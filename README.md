@@ -1,6 +1,6 @@
 #################################################################
 #						                #
-#                  Build Informations: Firestorm 7.3.0 (82754) Oct 27 2026	#
+#                  Build Informations: Firestorm 7.3.0 (82960) Nov 21 2026	#
 #						                #
 #################################################################
 #                    *Primary Build PC*                         #
@@ -380,6 +380,10 @@ x64_AVX2 = Firestorm-Private-Nogardrevlis-Lgpl-X64_AVX2
 - Reflected Update to VMware® Workstation Pro 26H1 26.0.0.25388281
 - Updated Current Build Info
 
-07.10..2026
+07.10.2026
 - Removed Keybase Download since it was not public anymore and gets shutdown in December.
 -  Updated Current Build Version
+
+21.11.2026
+- Removed OpenJPG Build from OneDrive Download Server
+- Updated Current Build Version
